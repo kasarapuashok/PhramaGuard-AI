@@ -1,0 +1,5 @@
+{
+  "name": "PharmaGuard AI",
+  "description": "A pharmacovigilance assistant that analyzes patient reviews to detect Adverse Drug Reactions (ADR) using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
